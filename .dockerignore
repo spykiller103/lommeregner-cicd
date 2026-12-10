@@ -1,0 +1,11 @@
+# Filer og mapper der IKKE skal sendes med til Docker ved "docker build".
+# Gør builds hurtigere og undgår at lokale build-filer havner i imaget.
+**/bin/
+**/obj/
+.git/
+.github/
+.vs/
+.vscode/
+tests/
+TestResults/
+*.md

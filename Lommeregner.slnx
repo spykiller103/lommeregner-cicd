@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".dockerignore" />
+    <File Path="Dockerfile.dockerfile" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/Lommeregner/Lommeregner.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Lommeregner.Tests/Lommeregner.Tests.csproj" />
+  </Folder>
+</Solution>
